@@ -1,5 +1,5 @@
 **Test**
 ----
 
-Text:
- :identtext
+:Text
+::Text2
